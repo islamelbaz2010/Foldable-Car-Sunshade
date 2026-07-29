@@ -1,0 +1,6 @@
+Product,Weight_Whole_g,Weight_Without_Bag_g,Part_Count_Total,Rib_Count,Hub_Type,Runner_Type,Joint_Count_Per_Rib,Joint_Count_Total,Lock_Type,Lock_Engagement_Force_N,Shaft_Material,Shaft_OD_mm,Shaft_Wall_mm,Rib_Material,Rib_Cross_Section_mm,Rib_Length_mm,Fabric_Material,Fabric_Coating,Canopy_Diameter_Deployed_mm,Canopy_Area_sqm,Attachment_Method,Hook_Material,Strap_Material,Strap_Width_mm,Strap_Length_mm,Assembly_Time_Trained_sec,Assembly_Time_First_Attempt_sec,Avg_Opening_Time_10cycles_sec,Avg_Closing_Time_10cycles_sec,Est_Factory_Cost_Commodity_USD,Est_Factory_Cost_Custom_USD,Est_Factory_Cost_Total_USD,Retail_Price_Paid_USD,Margin_Implied_pct,Failure_Points_Count,Primary_Failure_Point,Secondary_Failure_Point,Fastener_Count,Unique_Component_Count,Shared_Commodity_Count,Mfg_Complexity_1to5,Repairability_1to5,DFM_Score_1to5,DFA_Score_1to5,Packaging_Type,Packaging_Volume_L,Wind_Failure_Speed_mph,Wind_Failure_Subsystem,Notes
+B1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+B2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+M1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

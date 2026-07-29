@@ -1,0 +1,41 @@
+Cost_ID,Component_or_Category,Unit_ID,Qty_Per_Unit,Material_Cost_Per_Piece_USD_Low,Material_Cost_Per_Piece_USD_High,Mfg_Cost_Per_Piece_USD_Low,Mfg_Cost_Per_Piece_USD_High,Tooling_Amortized_Per_Piece_USD,Total_Cost_Per_Piece_USD_Low,Total_Cost_Per_Piece_USD_High,Total_Line_Cost_USD_Low,Total_Line_Cost_USD_High,Cost_Source,Commodity_or_Custom,Confidence_Level,Notes
+C-001,Hub — main body,ALL,,,,,,,,,,,,Custom,Inferred,"Injection mold — ABS or Zinc. Price varies heavily with material."
+C-002,Hub — sliding runner,ALL,,,,,,,,,,,,Custom,Inferred,"Injection mold or zinc die cast"
+C-003,Main rib — full assembly (all ribs),ALL,,,,,,,,,,,,Commodity,Inferred,"Aluminum extrusion or steel wire — price by weight and length"
+C-004,Mid-rib joint / hinge (per unit quantity),ALL,,,,,,,,,,,,Custom or Commodity,Inferred,"Injection mold nylon — small tool"
+C-005,Upper + lower spreader arms (all),ALL,,,,,,,,,,,,Commodity,Inferred,"Steel wire / rib tubing"
+C-006,Central shaft,ALL,,,,,,,,,,,,Commodity,Inferred,"Aluminum tube or steel tube"
+C-007,Canopy fabric — cut and sewn panel,ALL,,,,,,,,,,,,Commodity,Inferred,"Price per sqm fabric + cut + sew"
+C-008,Attachment straps — all,ALL,,,,,,,,,,,,Commodity,Inferred,"Webbing by meter"
+C-009,Attachment hooks — all,ALL,,,,,,,,,,,,Commodity or Custom,Inferred,"Stamped + plated or die cast"
+C-010,Buckles / adjusters — all,ALL,,,,,,,,,,,,Commodity,Inferred,"Injection mold PP"
+C-011,All pivot pins / rivets,ALL,,,,,,,,,,,,Commodity,Inferred,"Steel or brass — price by weight"
+C-012,Tip caps — all ribs,ALL,,,,,,,,,,,,Commodity,Inferred,"Injection mold rubber or TPE"
+C-013,Handle grip,ALL,,,,,,,,,,,,Commodity,Inferred,
+C-014,Lock button / spring assembly,ALL,,,,,,,,,,,,Custom,Inferred,
+C-015,Storage bag — sewn,ALL,,,,,,,,,,,,Commodity,Inferred,"190D or 210D nylon"
+C-016,Retail box / packaging,ALL,,,,,,,,,,,,Commodity,Inferred,
+C-017,Insert / instruction sheet,ALL,,,,,,,,,,,,Commodity,Inferred,
+C-018,Assembly labor — estimated time,ALL,,,,,,,,,,,,N/A,Inferred,"Manual assembly time observation × China labor rate estimate"
+C-019,Quality control / inspection,ALL,,,,,,,,,,,,N/A,Inferred,
+C-020,Packaging labor,ALL,,,,,,,,,,,,N/A,Inferred,
+,,,,,,,,,,,,,,,
+,SUBTOTAL — Commodity components,B1,,,,,,,,,,,,,,
+,SUBTOTAL — Custom components (tooling-dependent),B1,,,,,,,,,,,,,,
+,SUBTOTAL — Assembly labor,B1,,,,,,,,,,,,,,
+,TOTAL ESTIMATED FACTORY COST,B1,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,SUBTOTAL — Commodity components,B2,,,,,,,,,,,,,,
+,SUBTOTAL — Custom components (tooling-dependent),B2,,,,,,,,,,,,,,
+,SUBTOTAL — Assembly labor,B2,,,,,,,,,,,,,,
+,TOTAL ESTIMATED FACTORY COST,B2,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,SUBTOTAL — Commodity components,M1,,,,,,,,,,,,,,
+,SUBTOTAL — Custom components (tooling-dependent),M1,,,,,,,,,,,,,,
+,SUBTOTAL — Assembly labor,M1,,,,,,,,,,,,,,
+,TOTAL ESTIMATED FACTORY COST,M1,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,SUBTOTAL — Commodity components,P1,,,,,,,,,,,,,,
+,SUBTOTAL — Custom components (tooling-dependent),P1,,,,,,,,,,,,,,
+,SUBTOTAL — Assembly labor,P1,,,,,,,,,,,,,,
+,TOTAL ESTIMATED FACTORY COST,P1,,,,,,,,,,,,,,

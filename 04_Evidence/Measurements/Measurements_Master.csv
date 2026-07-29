@@ -1,0 +1,59 @@
+Measurement_ID,Category,Measurement_Name,Unit,B1_Value,B2_Value,M1_Value,P1_Value,R1_Value,Tool,Notes
+M-001,Overall — Deployed,Canopy diameter — widest axis,mm,,,,,,"Tape measure — straight across deployed canopy","Measure at widest point"
+M-002,Overall — Deployed,Canopy diameter — perpendicular axis,mm,,,,,,"Tape measure","May differ if elliptical"
+M-003,Overall — Deployed,Canopy depth front-to-back (if non-circular),mm,,,,,,"Tape measure",
+M-004,Overall — Deployed,Deployed height — hub to lowest canopy point,mm,,,,,,"Tape measure",
+M-005,Overall — Deployed,Deployed height — shaft bottom to canopy top,mm,,,,,,"Tape measure",
+M-006,Overall — Folded,Folded overall length (longest dimension),mm,,,,,,"Tape measure","Including handle"
+M-007,Overall — Folded,Folded diameter (rolled bundle),mm,,,,,,"Calipers","Measure at widest folded point"
+M-008,Overall — Folded,Folded diameter — storage bag compressed,mm,,,,,,"Tape measure",
+M-009,Weight,Whole product as-received — with bag,g,,,,,,"Kitchen scale ±1g",
+M-010,Weight,Whole product — without bag,g,,,,,,"Kitchen scale ±1g",
+M-011,Weight,Storage bag alone,g,,,,,,"Kitchen scale ±1g",
+M-012,Weight,Canopy fabric alone (detached),g,,,,,,"Kitchen scale ±1g",
+M-013,Weight,Hub assembly (all parts),g,,,,,,"Kitchen scale ±1g",
+M-014,Weight,All ribs combined,g,,,,,,"Kitchen scale ±1g",
+M-015,Weight,All straps and hooks combined,g,,,,,,"Kitchen scale ±1g",
+M-016,Weight,All hardware (pins / rivets / misc),g,,,,,,"Kitchen scale ±1g",
+M-017,Rib,Rib count (total radial ribs),count,,,,,,"Visual count","Count main ribs only"
+M-018,Rib,Main rib length — hub to tip,mm,,,,,,"Calipers / ruler","Closed/retracted rib"
+M-019,Rib,Main rib outer diameter (if round),mm,,,,,,"Calipers",
+M-020,Rib,Main rib outer width (if flat / profile),mm,,,,,,"Calipers",
+M-021,Rib,Main rib outer height (if flat / profile),mm,,,,,,"Calipers",
+M-022,Rib,Main rib wall thickness,mm,,,,,,"Calipers","Measure at cut section if accessible"
+M-023,Rib,Extension rib length (if 2-section rib),mm,,,,,,"Calipers",
+M-024,Rib,Extension rib outer diameter / width,mm,,,,,,"Calipers",
+M-025,Rib,Mid-rib joint hinge length,mm,,,,,,"Calipers",
+M-026,Rib,Mid-rib joint hinge width,mm,,,,,,"Calipers",
+M-027,Rib,Upper spreader arm length,mm,,,,,,"Calipers","Arm from hub to rib"
+M-028,Rib,Lower spreader arm length (runner rib),mm,,,,,,"Calipers","Arm from runner to rib"
+M-029,Hub,Hub body height,mm,,,,,,"Calipers",
+M-030,Hub,Hub body outer diameter — top,mm,,,,,,"Calipers",
+M-031,Hub,Hub body outer diameter — bottom,mm,,,,,,"Calipers",
+M-032,Hub,Runner / sliding piece height,mm,,,,,,"Calipers",
+M-033,Hub,Runner outer diameter — top,mm,,,,,,"Calipers",
+M-034,Hub,Runner travel distance — open to closed,mm,,,,,,"Ruler","Mark closed position / open position / measure delta"
+M-035,Hub,Number of rib pivot arms on hub,count,,,,,,"Visual",
+M-036,Hub,Pivot hole diameter (hub-to-rib pin),mm,,,,,,"Calipers","Measure hole in hub arm"
+M-037,Shaft,Shaft outer diameter — at handle,mm,,,,,,"Calipers",
+M-038,Shaft,Shaft wall thickness,mm,,,,,,"Calipers",
+M-039,Shaft,Shaft total length — folded,mm,,,,,,"Ruler",
+M-040,Shaft,Shaft total length — extended (if telescopic),mm,,,,,,"Ruler",
+M-041,Fabric,Canopy panel count,count,,,,,,"Visual count",
+M-042,Fabric,Single panel width — widest point,mm,,,,,,"Tape measure","Measure one panel laid flat"
+M-043,Fabric,Single panel length — along rib direction,mm,,,,,,"Tape measure",
+M-044,Fabric,Hem width — perimeter binding,mm,,,,,,"Calipers",
+M-045,Fabric,Attachment loop / eyelet spacing,mm,,,,,,"Ruler","From one tip loop to next"
+M-046,Fabric,Eyelet inner diameter (if metal eyelet),mm,,,,,,"Calipers",
+M-047,Attachment,Strap width,mm,,,,,,"Calipers",
+M-048,Attachment,Strap total length — extended,mm,,,,,,"Ruler",
+M-049,Attachment,Hook width — inner clearance,mm,,,,,,"Calipers","Width of hook gap for door/mirror"
+M-050,Attachment,Hook depth — inner clearance,mm,,,,,,"Calipers","Depth into hook from opening"
+M-051,Attachment,Hook jaw opening width,mm,,,,,,"Calipers","Maximum opening"
+M-052,Attachment,Number of attachment points (hooks/straps),count,,,,,,"Visual count",
+M-053,Performance,Average opening time — 10 cycles,sec,,,,,,"Stopwatch","Record each cycle in 07_Test_Log.csv; enter average here"
+M-054,Performance,Average closing time — 10 cycles,sec,,,,,,"Stopwatch",
+M-055,Performance,Opening force at runner — measured,N,,,,,,"Spring scale","Force required to push runner up to open"
+M-056,Performance,Closing force at runner — measured,N,,,,,,"Spring scale","Force to pull runner down to close"
+M-057,Performance,Lock engagement force,N,,,,,,"Spring scale","Force required to engage latch click"
+M-058,Performance,Lock release force,N,,,,,,"Spring scale","Force required to press button and release latch"

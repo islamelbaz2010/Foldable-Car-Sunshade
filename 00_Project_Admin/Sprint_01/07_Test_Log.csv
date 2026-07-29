@@ -1,0 +1,57 @@
+Date,Unit_ID,WP,Test_Type,Sub_Test,Attempt,Value,Unit,Pass_Fail,Marketed_Claim,Delta_vs_Claim,Operator,Evidence_File,Notes
+,B1,WP-02,Opening Time,Baseline attempt 1 — instruction-following,1,,seconds,,,,,VID_001,Time from package opened to fully deployed and straps tensioned
+,B1,WP-02,Opening Time,Baseline attempt 2,2,,seconds,,,,,VID_001,Same operator second attempt
+,B1,WP-02,Opening Time,Post 10-cycle attempt,3,,seconds,,,,,VID_003,After 10-cycle wear-in
+,B2,WP-02,Opening Time,Baseline attempt 1,1,,seconds,,,,,VID_001,
+,B2,WP-02,Opening Time,Baseline attempt 2,2,,seconds,,,,,VID_001,
+,M1,WP-02,Opening Time,Baseline attempt 1,1,,seconds,,,,,VID_001,
+,M1,WP-02,Opening Time,Baseline attempt 2,2,,seconds,,,,,VID_001,
+,P1,WP-02,Opening Time,Baseline attempt 1,1,,seconds,,,,,VID_001,
+,P1,WP-02,Opening Time,Baseline attempt 2,2,,seconds,,,,,VID_001,
+,B1,WP-02,Closing Time,Baseline attempt 1,1,,seconds,,,,,VID_002,Time from fully deployed to packed in bag
+,B1,WP-02,Closing Time,Baseline attempt 2,2,,seconds,,,,,VID_002,
+,B2,WP-02,Closing Time,Baseline attempt 1,1,,seconds,,,,,VID_002,
+,M1,WP-02,Closing Time,Baseline attempt 1,1,,seconds,,,,,VID_002,
+,P1,WP-02,Closing Time,Baseline attempt 1,1,,seconds,,,,,VID_002,
+,R1,WP-05,Wind Test,Step 5 mph — correctly tensioned,1,,mph,Pass/Fail,,,,Wind_Log_001,Unit mounted per instructions — straps tensioned as instructed
+,R1,WP-05,Wind Test,Step 10 mph — correctly tensioned,2,,mph,Pass/Fail,,,,Wind_Log_001,
+,R1,WP-05,Wind Test,Step 15 mph — correctly tensioned,3,,mph,Pass/Fail,,,,Wind_Log_001,
+,R1,WP-05,Wind Test,Step 20 mph — correctly tensioned,4,,mph,Pass/Fail,,,,Wind_Log_001,
+,R1,WP-05,Wind Test,Step 25 mph — correctly tensioned,5,,mph,Pass/Fail,,,,Wind_Log_001,Marketed claim typically 25-30 mph
+,R1,WP-05,Wind Test,Step 30 mph — correctly tensioned,6,,mph,Pass/Fail,,,,Wind_Log_001,
+,R1,WP-05,Wind Test,Failure speed — correctly tensioned,,mph (at failure),Fail,,,,Wind_Log_001,Note subsystem that failed first: STRAP / HUB / FRAME / FABRIC
+,R1,WP-05,Wind Test,Step 15 mph — under-tensioned by 20%,1,,mph,Pass/Fail,,,,Wind_Log_002,Sensitivity test — deliberate under-tensioning
+,R1,WP-05,Wind Test,Failure speed — under-tensioned,,mph (at failure),Fail,,,,Wind_Log_002,Compare to correctly-tensioned failure speed
+,B1,WP-05,Wind Test,Step 5 mph — correctly tensioned (if unit available),1,,mph,Pass/Fail,,,,Wind_Log_003,Optional — only if B1 not fully destroyed in teardown
+,M1,WP-05,Wind Test,Step 5 mph — correctly tensioned (if unit available),1,,mph,Pass/Fail,,,,Wind_Log_004,Optional
+,P1,WP-05,Wind Test,Step 5 mph — correctly tensioned (if unit available),1,,mph,Pass/Fail,,,,Wind_Log_005,Optional
+,B1,WP-06,UV Test,Pre-exposure fabric tensile — control swatch,Baseline,,N/mm or N,Pass/Fail,,,,UV_Log_001,Baseline before exposure — record exact value
+,B2,WP-06,UV Test,Pre-exposure fabric tensile — control swatch,Baseline,,N/mm or N,Pass/Fail,,,,UV_Log_001,
+,M1,WP-06,UV Test,Pre-exposure fabric tensile — control swatch,Baseline,,N/mm or N,Pass/Fail,,,,UV_Log_001,
+,P1,WP-06,UV Test,Pre-exposure fabric tensile — control swatch,Baseline,,N/mm or N,Pass/Fail,,,,UV_Log_001,
+,B1,WP-06,UV Test,Post-exposure fabric tensile,Post-exposure,,N/mm or N,Pass/Fail,,,,UV_Log_002,Compare to baseline — record % change
+,B2,WP-06,UV Test,Post-exposure fabric tensile,Post-exposure,,N/mm or N,Pass/Fail,,,,UV_Log_002,
+,M1,WP-06,UV Test,Post-exposure fabric tensile,Post-exposure,,N/mm or N,Pass/Fail,,,,UV_Log_002,
+,P1,WP-06,UV Test,Post-exposure fabric tensile,Post-exposure,,N/mm or N,Pass/Fail,,,,UV_Log_002,
+,B1,WP-06,UV Observation,Visual inspection post-exposure — fabric color change,Post-exposure,,Visual,Pass/Fail,,,,UV_Log_003,Note any chalking / fading / cracking
+,B1,WP-06,UV Observation,Visual inspection post-exposure — plastic brittleness,Post-exposure,,Visual,Pass/Fail,,,,UV_Log_003,
+,B1,WP-07,Heat Test,Pre-soak dimension — hub body length,Baseline,,mm,,,,,Heat_Log_001,Record exact value with calipers
+,B1,WP-07,Heat Test,Pre-soak hardness — hub body,Baseline,,Shore A or D,,,,,Heat_Log_001,
+,B1,WP-07,Heat Test,Post 4hr soak — hub body length,Post-soak,,mm,Pass/Fail,,,,Heat_Log_002,Target temp must be real sourced GCC figure (not assumed)
+,B1,WP-07,Heat Test,Post 4hr soak — hub body hardness,Post-soak,,Shore A or D,Pass/Fail,,,,Heat_Log_002,
+,B1,WP-07,Heat Test,Post 5-cycle thermal — hub body length,Post-cycle,,mm,Pass/Fail,,,,Heat_Log_003,Cyclic: heat soak → cool → repeat 5 times
+,B1,WP-07,Heat Test,Post 5-cycle thermal — visual deformation,Post-cycle,,Visual,Pass/Fail,,,,Heat_Log_003,Any visible warping or cracking
+,B2,WP-07,Heat Test,Pre-soak dimension — hub body length,Baseline,,mm,,,,,Heat_Log_001,
+,M1,WP-07,Heat Test,Pre-soak dimension — hub body length,Baseline,,mm,,,,,Heat_Log_001,
+,P1,WP-07,Heat Test,Pre-soak dimension — hub body length,Baseline,,mm,,,,,Heat_Log_001,
+,B1,WP-02,Water Test,Spray test — fabric seam water penetration,1,,Visual,Pass/Fail,,,,Water_Log_001,Spray seams for 30 seconds — check for water penetration on underside
+,B2,WP-02,Water Test,Spray test — fabric seam water penetration,1,,Visual,Pass/Fail,,,,Water_Log_001,
+,M1,WP-02,Water Test,Spray test — fabric seam water penetration,1,,Visual,Pass/Fail,,,,Water_Log_001,
+,P1,WP-02,Water Test,Spray test — fabric seam water penetration,1,,Visual,Pass/Fail,,,,Water_Log_001,
+,B1,WP-04,Failure Notes,Joint fatigue — hub pivot visual rating (pre-test),Baseline,,-,Rating 1-5,,,,MCR_001,1=No concern 5=Visible failure risk. Note basis for rating.
+,B1,WP-04,Failure Notes,Joint fatigue — rib-tip-to-fabric visual rating (pre-test),Baseline,,-,Rating 1-5,,,,MCR_002,
+,B1,WP-04,Failure Notes,Strap-attachment visual risk rating (pre-test),Baseline,,-,Rating 1-5,,,,MCR_003,Primary failure hypothesis — rate carefully
+,B2,WP-04,Failure Notes,Joint fatigue — hub pivot visual rating,Baseline,,-,Rating 1-5,,,,MCR_001,
+,B2,WP-04,Failure Notes,Strap-attachment visual risk rating,Baseline,,-,Rating 1-5,,,,MCR_003,
+,M1,WP-04,Failure Notes,Joint fatigue — hub pivot visual rating,Baseline,,-,Rating 1-5,,,,MCR_001,
+,P1,WP-04,Failure Notes,Joint fatigue — hub pivot visual rating,Baseline,,-,Rating 1-5,,,,MCR_001,
