@@ -1,0 +1,15 @@
+.DS_Store
+
+*.zip
+
+04_Evidence/
+
+CAD/
+
+Exports/
+
+*.step
+*.stp
+*.iges
+*.igs
+*.stl
