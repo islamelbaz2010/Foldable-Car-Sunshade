@@ -1,0 +1,41 @@
+Part_No,Sub_Assembly,Description,Qty,Material,Process,Est_Weight_g,Confidence,Notes
+P-001,SA-01,Hub body / crown,1,PA6 or ABS,Injection molding,80,LOW,HUB_OD x HUB_HEIGHT; must survive GCC heat
+P-002,SA-01,Runner / ferrule,1,POM or ABS,Injection molding,60,LOW,Slides on hub stem; low-friction bore
+P-003,SA-01,Latch / lock button,1,ABS,Injection molding,8,LOW,Engages runner notch
+P-004,SA-01,Latch return spring,1,Stainless steel wire,Wire forming,4,LOW,Pre-load TBD from hub pocket
+P-010A,SA-02,Main rib — front/rear short,2,Solid FRP rod RIB_OD,Pultrusion / cut,120,LOW,RIB_SHORT_LENGTH; front/rear center ribs
+P-010B,SA-02,Main rib — corner long,4,Solid FRP rod RIB_OD,Pultrusion / cut,135,LOW,RIB_LONG_LENGTH; four corner ribs
+P-011,SA-02,Inner rib extension,6,Solid FRP rod RIB_OD or smaller,Pultrusion / cut,100,LOW,RIB_SECTION_2_LENGTH; only if 2-section
+P-012,SA-02,Mid-rib hinge joint,6,PP or PA6,Injection molding,50,LOW,Hinge for folding rib
+P-013,SA-02,Upper spreader arm,6,Low-carbon steel wire Ø4mm,Wire forming / bending,15,LOW,SPREADER_UPPER_LENGTH
+P-014,SA-02,Lower spreader arm (runner rib),6,Low-carbon steel wire Ø4mm,Wire forming / bending,15,LOW,SPREADER_LOWER_LENGTH
+P-015,SA-02,Rib tip cap,6,TPE / rubber,Injection / compression molding,12,LOW,RIB_TIP_CAP_OD x RIB_TIP_CAP_LENGTH
+P-016,SA-02,Pivot pin — hub to upper spreader,6,Zinc-plated steel,Cold heading / wire cut,2,LOW,PIVOT_DIA_HUB_UPPER
+P-017,SA-02,Pivot pin — runner to lower spreader,6,Zinc-plated steel,Cold heading / wire cut,2,LOW,PIVOT_DIA_RUNNER_LOWER
+P-018,SA-02,Pivot pin — upper spreader to rib,12,Zinc-plated steel,Cold heading / wire cut,2,LOW,PIVOT_DIA_SPREADER_RIB
+P-019,SA-02,Pivot pin — lower spreader to rib,12,Zinc-plated steel,Cold heading / wire cut,2,LOW,PIVOT_DIA_SPREADER_RIB
+P-020,SA-02,Pivot pin — rib to hub,6,Zinc-plated steel,Cold heading / wire cut,3,LOW,PIVOT_DIA_RIB_HUB; highest load
+P-030A,SA-03,Canopy panel — front central,1,190T/210D UV-coated polyester,Die cut + sewing,80,LOW,PANEL_CENTRAL_FRONT_LENGTH x PANEL_CENTRAL_FRONT_WIDTH
+P-030B,SA-03,Canopy panel — rear central,1,190T/210D UV-coated polyester,Die cut + sewing,80,LOW,PANEL_CENTRAL_REAR_LENGTH x PANEL_CENTRAL_REAR_WIDTH
+P-030C,SA-03,Canopy panel — front-left,1,190T/210D UV-coated polyester,Die cut + sewing,40,LOW,Side triangle
+P-030D,SA-03,Canopy panel — front-right,1,190T/210D UV-coated polyester,Die cut + sewing,40,LOW,Side triangle
+P-030E,SA-03,Canopy panel — rear-left,1,190T/210D UV-coated polyester,Die cut + sewing,40,LOW,Side triangle
+P-030F,SA-03,Canopy panel — rear-right,1,190T/210D UV-coated polyester,Die cut + sewing,40,LOW,Side triangle
+P-031,SA-03,Hub collar / crown cap,1,UV-coated polyester,Die cut + sewing,15,LOW,HUB_COLLAR_OD with opening
+P-032,SA-03,Hem binding / edge tape,1 set,Polyester webbing 20mm,Sewing / heat seal,25,LOW,Full canopy perimeter
+P-033,SA-03,Rib tip loop,6,Nylon webbing 20mm,Sewing,10,LOW,Loop around rib tip
+P-034,SA-03,Attachment grommet,10,Brass or steel,Eyelet press,20,LOW,4 primary + 6 windproof
+P-040A,SA-04,Primary door strap,2,Nylon webbing 25mm,Cut + sew + buckle,40,LOW,PRIMARY_STRAP_LENGTH
+P-040B,SA-04,Mirror hook strap,2,Nylon webbing 25mm,Cut + sew + hook,30,LOW,MIRROR_HOOK_STRAP_LENGTH
+P-041,SA-04,Mirror hook,2,ABS or zinc die cast,Injection / die cast,20,LOW,Padded; vehicle profile TBD
+P-042,SA-04,Buckle adjuster,4,PP,Injection molding,12,LOW,Commodity 25mm buckle
+P-043,SA-04,Anchor ring / D-ring,4,Zinc-plated steel,Wire forming + weld,15,LOW,ANCHOR_RING_ID
+P-044,SA-04,Windproof rope with hook,6,Nylon cord + hook,Cut + crimp / sew,30,LOW,WINDPROOF_ROPE_LENGTH
+P-045,SA-04,Windproof rope adjuster,6,PP or spring toggle,Injection molding,6,LOW,Tension lock
+P-060,SA-06,Storage bag body,1,190D polyester,Industrial sewing,60,LOW,BAG_LENGTH x BAG_DIAMETER
+P-061,SA-06,Drawstring / closure,1,Nylon cord,Cut + crimp,5,LOW,Drawstring for bag
+P-062,SA-06,Carry handle,1,Nylon webbing,Sewing,10,LOW,Loop handle
+P-070,SA-07,Retail box,1,Corrugated cardboard E-flute,Die cut + gluing,80,LOW,~BAG_LENGTH+50 x BAG_DIAMETER+40
+P-071,SA-07,Inner tray or insert,0–1,EPE foam or molded pulp,Die cut,0,LOW,Optional
+P-072,SA-07,Instruction sheet,1,130gsm coated paper,Offset printing,15,LOW,Multi-language
+P-073,SA-07,Brand label / sticker,1–2,PP adhesive label,Label printing,3,LOW,TBD

@@ -1,0 +1,83 @@
+Parameter_Name,Default_Value,Unit,Min,Max,Confidence,Source,Notes,Editable
+RIB_COUNT,6,n,4,12,HIGH,Competitor_01/02/04.jpg,6-rib frame visible in all reference photos; editable if later evidence changes,Y
+CANOPY_LENGTH,4000,mm,2500,4500,HIGH,Competitor_02/04.jpg,Deployed overall front-to-back dimension from top view,Y
+CANOPY_WIDTH,2100,mm,1500,2500,HIGH,Competitor_02/04.jpg,Deployed overall side-to-side dimension from top view,Y
+CANOPY_SHAPE,6-panel rectangular,text,,,HIGH,Competitor_04.jpg,2 central trapezoidal panels + 4 triangular side panels,Y
+HUB_OFFSET_X,0,mm,-500,500,MEDIUM,Assumed for V0,Hub lateral offset from canopy center; 0 = centered,Y
+HUB_OFFSET_Y,0,mm,-500,500,MEDIUM,Assumed for V0,Hub front/back offset from canopy center; 0 = centered,Y
+PANEL_COUNT,6,n,4,12,HIGH,Competitor_04.jpg,Derived from RIB_COUNT for V0,Y
+FABRIC_OVERHANG,50,mm,0,150,LOW,RFQ_v0 / Dashboard Defender public spec,Canopy fabric beyond rib tip; left as parameter,Y
+FOLDED_LENGTH,800,mm,400,1200,LOW,Competitor_01/04.jpg,Folded bundle length before storage bag; unverified,Y
+FOLDED_DIAMETER,160,mm,120,220,LOW,Competitor_01/04.jpg,Folded bundle diameter; unverified,Y
+HUB_OD,70,mm,60,90,LOW,RFQ_v0 / umbrella practice,Hub crown outside diameter,Y
+HUB_HEIGHT,50,mm,35,70,LOW,RFQ_v0 / umbrella practice,Hub crown axial height,Y
+HUB_ARM_COUNT,=RIB_COUNT,n,4,12,HIGH,Derived,Number of pivot arms equals rib count,Y
+HUB_ARM_LENGTH,25,mm,15,40,LOW,RFQ_v0,Distance from hub axis to pivot center; needs factory verification,Y
+HUB_ARM_THICKNESS,3,mm,2,6,LOW,Umbrella practice,Wall/pivot arm thickness,Y
+HUB_BORE_DIAMETER,20,mm,10,30,LOW,Umbrella practice,Central bore for runner stem or hub shaft,Y
+HUB_MATERIAL,PA6,text,,,MEDIUM,RFQ_v0,High-temperature option preferred for GCC; ABS acceptable for quotation,Y
+HUB_FINISH,Matte black,text,,,LOW,Competitor photos,Class A visible surface,Y
+HUB_DRAFT_ANGLE,1.5,deg,0.5,3,MEDIUM,Injection molding best practice,Typical injection draft for hub shell,Y
+HUB_WALL_THICKNESS,2.5,mm,1.5,4,LOW,Structural estimate,Minimum wall for molded hub arms,Y
+RUNNER_OD,55,mm,45,70,LOW,RFQ_v0 / umbrella practice,Runner outside diameter,Y
+RUNNER_ID,35,mm,25,55,LOW,RFQ_v0,Runner bore must slide on hub OD or stem; editable when hub is sized,Y
+RUNNER_HEIGHT,30,mm,20,45,LOW,RFQ_v0,Runner axial height,Y
+RUNNER_ARM_COUNT,=RIB_COUNT,n,4,12,HIGH,Derived,Lower spreader pivot arm count equals rib count,Y
+RUNNER_TRAVEL,80,mm,20,150,LOW,Open issue OI-002 / umbrella practice,Distance from closed to deployed; must be verified by factory or physical unit,Y
+RUNNER_LATCH_NOTCH_DEPTH,3,mm,2,5,LOW,Umbrella practice,Latch engagement depth,Y
+RUNNER_BORE_CLEARANCE,0.2,mm,0.05,0.5,LOW,Fit design,Sliding clearance on hub/stem,Y
+RUNNER_MATERIAL,POM,text,,,MEDIUM,RFQ_v0,Low-friction acetal preferred; ABS acceptable,Y
+RIB_OD,8,mm,6,12,MEDIUM,RFQ_v0 / market listings,Standard solid fiberglass pultruded rod,Y
+RIB_CROSS_SECTION,Solid,text,,,MEDIUM,RFQ_v0,Solid round rod; tube alternatives possible,Y
+RIB_SHORT_LENGTH,2000,mm,1500,2500,MEDIUM,Derived,CANOPY_LENGTH/2 — front/rear center ribs (P-010A),Y
+RIB_LONG_LENGTH,2250,mm,1700,2800,MEDIUM,Derived,sqrt((CANOPY_WIDTH/2)^2+(CANOPY_LENGTH/2)^2) — corner ribs (P-010B),Y
+RIB_SECTION_COUNT,2,n,1,4,LOW,RFQ_v0 / folding requirement,Number of fold sections per rib,Y
+RIB_SECTION_1_LENGTH,1000,mm,500,1500,LOW,Derived,Outer/main section; half of short rib if 2-section,Y
+RIB_SECTION_2_LENGTH,1000,mm,500,1500,LOW,Derived,Inner/extension section; half of short rib if 2-section,Y
+RIB_HINGE_ANGLE,180,deg,90,180,MEDIUM,Mechanism,Deployed angle — straight line,Y
+RIB_FOLDED_ANGLE,90,deg,45,120,LOW,Storage,Folded angle at mid-rib hinge,Y
+RIB_TIP_CAP_OD,10,mm,8,14,LOW,RFQ_v0,Cap outside diameter / fit over RIB_OD,Y
+RIB_TIP_CAP_LENGTH,20,mm,15,30,LOW,Competitor photos / RFQ_v0,Soft cap length covering rib tip,Y
+RIB_MATERIAL,Pultruded FRP,text,,,MEDIUM,RFQ_v0,Fiberglass rod; aluminum or steel alternative possible,Y
+SPREADER_WIRE_DIA,4,mm,3,5,LOW,RFQ_v0,Steel wire rod diameter for upper/lower spreaders,Y
+SPREADER_UPPER_LENGTH,1000,mm,700,1400,LOW,Derived/umbrella practice,Upper spreader arm length hub-to-rib mid,Y
+SPREADER_LOWER_LENGTH,1000,mm,700,1400,LOW,Derived/umbrella practice,Lower spreader arm length runner-to-rib mid,Y
+SPREADER_EYE_DIA,4,mm,3,5,LOW,RFQ_v0,Loop/eye inside diameter for pivot pin,Y
+SPREADER_BEND_RADIUS,8,mm,5,12,LOW,Wire forming,Bend radius at eye/loop ends,Y
+SPREADER_MATERIAL,Low-carbon steel,text,,,MEDIUM,RFQ_v0,Zinc-plated bright wire; aluminum alternative possible,Y
+PIVOT_DIA_HUB_UPPER,3,mm,2.5,4,LOW,RFQ_v0 / practice,Pin at hub arm to upper spreader,Y
+PIVOT_DIA_RUNNER_LOWER,3,mm,2.5,4,LOW,RFQ_v0 / practice,Pin at runner arm to lower spreader,Y
+PIVOT_DIA_SPREADER_RIB,3,mm,2.5,4,LOW,RFQ_v0 / practice,Pin connecting spreader to rib,Y
+PIVOT_DIA_RIB_HUB,3.5,mm,3,5,LOW,RFQ_v0 / practice,Highest-loaded pin — main rib to hub,Y
+PIVOT_LENGTH_PEEN_ALLOWANCE,4,mm,2,6,LOW,RFQ_v0,Extra pin length each side for peening/clinching,Y
+PANEL_CENTRAL_FRONT_WIDTH,1050,mm,800,1200,LOW,Derived default,Central front panel width at hem; 0.5*CANOPY_WIDTH starting point,Y
+PANEL_CENTRAL_REAR_WIDTH,1050,mm,800,1200,LOW,Derived default,Central rear panel width at hem,Y
+PANEL_CENTRAL_FRONT_LENGTH,2000,mm,1500,2200,LOW,Derived default,Central front panel length from hub to front edge,Y
+PANEL_CENTRAL_REAR_LENGTH,2000,mm,1500,2200,LOW,Derived default,Central rear panel length from hub to rear edge,Y
+PANEL_SIDE_BASE,525,mm,300,700,LOW,Derived default,(CANOPY_WIDTH - PANEL_CENTRAL_FRONT_WIDTH)/2 — side triangle base,Y
+PANEL_SIDE_HEIGHT,2000,mm,1500,2200,LOW,Derived default,Side triangle height along front/rear edge,Y
+RIB_SLEEVE_WIDTH,12,mm,10,15,LOW,RFQ_v0,Fabric pocket for 8 mm rib + clearance,Y
+SEAM_ALLOWANCE,10,mm,8,15,LOW,RFQ_v0,Standard industrial sewing allowance,Y
+HEM_WIDTH,18,mm,15,25,LOW,RFQ_v0,Finished canopy hem width,Y
+HEM_BINDING_WIDTH,20,mm,15,25,LOW,RFQ_v0,Binding tape width,Y
+HUB_COLLAR_OD,100,mm,80,130,LOW,RFQ_v0,Fabric cap over hub,Y
+HUB_COLLAR_OPENING,25,mm,15,40,LOW,RFQ_v0,Central opening for hub crown,Y
+TIP_LOOP_LENGTH,80,mm,60,100,LOW,RFQ_v0,Fabric loop around rib tip,Y
+PRIMARY_GROMMET_ID,10,mm,8,12,LOW,RFQ_v0,Primary strap attachment grommet ID,Y
+WINDPROOF_GROMMET_ID,8,mm,6,10,LOW,Estimated,Windproof rope attachment eye ID,Y
+FABRIC_WEIGHT_GSM,110,g/m2,90,150,MEDIUM,RFQ_v0,Base coated fabric weight,Y
+COATING_LAYERS,5,n,3,7,HIGH,RFQ_v0 / Amazon listings,5-layer UV/silver coating,Y
+PRIMARY_STRAP_WIDTH,25,mm,20,30,MEDIUM,RFQ_v0 / Competitor_04.jpg,Nylon webbing strap width,Y
+PRIMARY_STRAP_LENGTH,1500,mm,800,2000,LOW,Vehicle dependent,Main door strap length,Y
+MIRROR_HOOK_STRAP_LENGTH,800,mm,500,1200,LOW,Vehicle dependent,Strap from canopy to mirror hook,Y
+WINDPROOF_ROPE_COUNT,6,n,4,8,HIGH,Competitor_01.jpg,6 windproof ropes visible in wireframe,Y
+WINDPROOF_ROPE_LENGTH,1500,mm,1000,2500,LOW,Vehicle dependent,Per rope from rib tip to anchor,Y
+WINDPROOF_ROPE_DIA,4,mm,3,6,LOW,Estimated,Windproof rope diameter,Y
+BUCKLE_SLOT_WIDTH,25,mm,20,30,MEDIUM,RFQ_v0,Standard 25 mm webbing buckle,Y
+ANCHOR_RING_ID,25,mm,20,30,LOW,RFQ_v0,Strap-to-grommet ring inside dimension,Y
+HOOK_BODY_LENGTH,80,mm,60,100,LOW,RFQ_v0,Mirror hook body length,Y
+HOOK_OPENING_WIDTH,40,mm,25,60,LOW,Vehicle dependent,Hook opening to fit mirror profile,Y
+BAG_LENGTH,900,mm,600,1200,LOW,Derived from FOLDED_LENGTH,Storage bag length,Y
+BAG_DIAMETER,180,mm,120,250,LOW,Derived from FOLDED_DIAMETER,Storage bag diameter,Y
+BAG_MATERIAL,190D polyester,text,,,MEDIUM,RFQ_v0,Black storage bag material,Y
+DEPLOYED_RIB_ANGLE,15,deg,0,30,LOW,Assumed,Rib angle above horizontal when deployed; used to derive runner travel,Y
