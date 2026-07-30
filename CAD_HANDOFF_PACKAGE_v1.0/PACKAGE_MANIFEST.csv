@@ -1,0 +1,34 @@
+File,Purpose,Required,Priority,Source
+01_Project_Overview/README.md,Project objective and engineering constraints,Yes,High,README.md
+01_Project_Overview/PROJECT_INDEX.md,Document and image registry,Yes,Medium,PROJECT_INDEX.md
+02_Engineering_Specification/01_Engineering_Readiness_Report.md,Phase 0 review and continue/no-blocker decision,Yes,High,06_Engineering/01_Engineering_Readiness_Report.md
+02_Engineering_Specification/02_Product_Architecture.md,Component list sub-assemblies and interfaces,Yes,High,06_Engineering/02_Product_Architecture.md
+02_Engineering_Specification/05_CAD_Ready_Mechanical_Specification.md,Coordinate system geometry constraints and configurations,Yes,High,06_Engineering/05_CAD_Ready_Mechanical_Specification.md
+03_RFQ_REFERENCE/01_General_Assembly.md,Historical RFQ general assembly overview and key dimensions,Yes,Medium,00_Project_Admin/RFQ_v0/01_General_Assembly.md
+03_RFQ_REFERENCE/02_Exploded_View.md,Historical RFQ exploded view and part callouts,Yes,Medium,00_Project_Admin/RFQ_v0/02_Exploded_View.md
+03_RFQ_REFERENCE/05_Fabric_Cutting_Drawing.md,Historical RFQ fabric cutting and canopy geometry,Yes,Medium,00_Project_Admin/RFQ_v0/05_Fabric_Cutting_Drawing.md
+03_RFQ_REFERENCE/07_RFQ_Specification.md,Historical RFQ technical specification and factory questions,Yes,Medium,00_Project_Admin/RFQ_v0/07_RFQ_Specification.md
+04_BOM/03_BOM.csv,RFQ bill of materials,Yes,High,00_Project_Admin/RFQ_v0/03_BOM.csv
+04_BOM/04_Tube_Cutting_List.csv,RFQ tube and rod cutting list,Yes,High,00_Project_Admin/RFQ_v0/04_Tube_Cutting_List.csv
+04_BOM/06_Plastic_Parts_List.csv,RFQ plastic and die-cast parts list,Yes,Medium,00_Project_Admin/RFQ_v0/06_Plastic_Parts_List.csv
+04_BOM/08_Reference_BOM_v0.csv,V0 reference BOM aligned to 6-rib evidence,Yes,High,06_Engineering/08_Reference_BOM_v0.csv
+05_Reference_Images/Competitor_01.jpg,Reference photo showing 6-rib frame and windproof ropes,Yes,High,03_Research/Competitors/Competitor_01.jpg
+05_Reference_Images/Competitor_02.jpg,Reference photo showing deployed top view 4000x2100 mm,Yes,High,03_Research/Competitors/Competitor_02.jpg
+05_Reference_Images/Competitor_03.jpg,Reference photo of competitor product,Yes,Low,03_Research/Competitors/Competitor_03.jpg
+05_Reference_Images/Competitor_04.jpg,Reference photo and manual showing 6 panels straps and hub,Yes,High,03_Research/Competitors/Competitor_04.jpg
+05_Reference_Images/Competitor_05.jpg,Reference photo of deployed canopy on vehicles,Yes,Medium,03_Research/Competitors/Competitor_05.jpg
+06_Reference_Drawings/06_Manufacturing_Drawings.md,CAD-ready manufacturing drawings for every part,Yes,High,06_Engineering/06_Manufacturing_Drawings.md
+07_Parameters/03_Parameter_Register.csv,All editable parameters defaults ranges and sources,Yes,High,06_Engineering/03_Parameter_Register.csv
+08_Assumptions/04_Assumptions_Log.md,Evidence-based assumptions and RFQ_v0 deviations,Yes,High,06_Engineering/04_Assumptions_Log.md
+09_Manufacturing/Material_Master_List.csv,Material options and properties,Yes,Medium,04_Evidence/Material_Master_List.csv
+09_Manufacturing/Manufacturing_Process_List.csv,Manufacturing processes and tooling guidance,Yes,Medium,04_Evidence/Manufacturing_Process_List.csv
+10_Open_Questions/08_Open_Issues.md,Unresolved dimensions specifications and decisions,Yes,High,00_Project_Admin/RFQ_v0/08_Open_Issues.md
+11_Output_Structure/07_CAD_File_Index.md,Expected CAD file naming and export locations,Yes,High,06_Engineering/07_CAD_File_Index.md
+START_HERE.md,First-read orientation for the CAD engineer,Yes,High,CAD_HANDOFF_PACKAGE_v1.0 (generated)
+README_FOR_CAD_ENGINEER.md,CAD engineer orientation and build instructions,Yes,High,CAD_HANDOFF_PACKAGE_v1.0 (generated)
+CAD_TASK_LIST.md,Checklist of CAD work to perform,Yes,High,CAD_HANDOFF_PACKAGE_v1.0 (generated)
+DESIGN_INTENT.md,Design intent and anti-redesign rules,Yes,High,CAD_HANDOFF_PACKAGE_v1.0 (generated)
+EXPECTED_DELIVERABLES.md,Exact CAD deliverables and export formats,Yes,High,CAD_HANDOFF_PACKAGE_v1.0 (generated)
+CHANGELOG.md,V1.0 release changelog,Yes,High,CAD_HANDOFF_PACKAGE_v1.0 (generated)
+FINAL_RELEASE_REPORT.md,Final release report and readiness,Yes,High,CAD_HANDOFF_PACKAGE_v1.0 (generated)
+PACKAGE_MANIFEST.csv,This manifest,Yes,High,CAD_HANDOFF_PACKAGE_v1.0 (generated)
